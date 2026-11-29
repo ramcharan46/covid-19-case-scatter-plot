@@ -1,4 +1,4 @@
-# COVID-19 Case Scatter Plot
+# COVID-19 Case Scatter Plot — PRO-C103
 
 Uses Pandas and Plotly Express to plot cases by date and color the points by country.
 
